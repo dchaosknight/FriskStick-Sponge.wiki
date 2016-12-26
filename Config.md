@@ -1,4 +1,3 @@
-#Config
 FriskStick is a highly configurable plugin. This page breaks down the configuration file (`config/friskstick/friskstick.conf`) to help clarify any questions you may have.
 
 **Note: Some values use variables that will be replaced by the plugin when it needs them. If variables are used, they will be listed and explained along with the value.**
