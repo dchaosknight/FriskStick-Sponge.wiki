@@ -1,1 +1,5 @@
-#Welcome to the FriskStick wiki!
+###Welcome to the FriskStick wiki!
+For an explanation of how FriskStick works, please see [[Features|features]].  
+For a thorough breakdown of the configuration file, please see [[Config|config]].  
+For a list of commands, please see [[Commands|commands]].  
+For a list of permissions, please see [[Permissions|permissions]].
