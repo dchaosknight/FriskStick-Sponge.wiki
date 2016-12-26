@@ -1,9 +1,9 @@
 #Config
 FriskStick is a highly configurable plugin. This page breaks down the configuration file (`config/friskstick/friskstick.conf`) to help clarify any questions you may have.
 
-**Note: Some values use variables that will be replaced by the plugin when it needs them. If variables are used, they will be listed and explained along with the value.  
+**Note: Some values use variables that will be replaced by the plugin when it needs them. If variables are used, they will be listed and explained along with the value.**
 
-Additional Note: In addition to variables, messages also use Minecraft's [formatting codes](http://minecraft.gamepedia.com/Formatting_codes) to display colors in chat. These codes consist of an ampersand (&) and a single character determining the formatting code to use.
+**Additional Note: In addition to variables, messages also use Minecraft's [formatting codes](http://minecraft.gamepedia.com/Formatting_codes) to display colors in chat. These codes consist of an ampersand (&) and a single character determining the formatting code to use.**
 
 ##Plugin Options
 **drugs**  
@@ -81,3 +81,44 @@ The message to send to a player on the run when they take damage.
 
 **beatdown-time-limit**  
 The amount of time (in minutes) for which a player will be on the run.
+
+##Messages
+
+**frisk-success-player-msg**  
+The message to send to a player when they are frisked and have drugs.  
+* **Variables:**
+    * **%cop%** - The name of the player who frisked them
+    * **%druglist%** - The list of drugs that were found 
+
+**frisk-success-cop-msg**  
+The message to send to a player when they frisk someone and find drugs.  
+* **Variables:**
+    * **%player%** - The name of the player who was frisked
+    * **%druglist%** - The list of drugs that were found 
+
+**frisk-failure-player-msg**  
+The message to send to a player when they are frisked but have no drugs.  
+* **Variables:**
+    * **%cop%** - The name of the player who frisked them
+
+**frisk-failure-cop-msg**  
+The message to send to a player when they frisk someone but don't find any drugs.  
+* **Variables:**
+    * **%player%** - The name of the player who was frisked
+
+**report-msg**  
+The message to send to all players with the `friskstick.report.receive` permission when a report is submitted.
+* **Variables:**
+    * **%reporter%** - The name of the player who made the report
+    * **%reported%** - The name of the player being reported
+
+**report-list-msg**  
+The format of each report when a player runs the /report list command.
+* **Variables:**
+    * **%index%** - The index of the report (i.e. report #1, #2, #3...); used when deleting reports
+    * **%reporter%** - The name of the player who made the report
+    * **%reported%** - The name of the player being reported
+    * **%timestamp%** - The time the report was submitted; the format is determined by the value of **timestamp**
+
+**timestamp**  
+The date/time format to be used when listing the date and time of a report. A full explanation of what characters can be used here can be found in the documentation of Java's `[SimpleDateFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html)` class. By default, the format is such that if a report were made on April 17, 2013 at 5:46:23 P.M., the timestamp in the report list would be `2013-04-17 17:46:23`.
