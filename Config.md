@@ -121,4 +121,4 @@ The format of each report when a player runs the /report list command.
     * **%timestamp%** - The time the report was submitted; the format is determined by the value of **timestamp**
 
 **timestamp**  
-The date/time format to be used when listing the date and time of a report. A full explanation of what characters can be used here can be found in the documentation of Java's `[SimpleDateFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html)` class. By default, the format is such that if a report were made on April 17, 2013 at 5:46:23 P.M., the timestamp in the report list would be `2013-04-17 17:46:23`.
+The date/time format to be used when listing the date and time of a report. A full explanation of what characters can be used here can be found in the documentation of Java's [`SimpleDateFormat`](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html) class. By default, the format is such that if a report were made on April 17, 2013 at 5:46:23 P.M., the timestamp in the report list would be `2013-04-17 17:46:23`.
